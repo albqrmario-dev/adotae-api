@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "Adotaê — API REST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "GET /animais",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/animais"
+      }
+    },
+    {
+      "name": "GET /animais/{{id}}",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/animais/{{id}}"
+      }
+    },
+    {
+      "name": "POST /animais",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/animais",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Luna\",\n  \"especie\": \"cachorro\",\n  \"idade\": 18,\n  \"porte\": \"medio\",\n  \"sexo\": \"femea\",\n  \"descricao\": \"Animal fictício para testes acadêmicos.\",\n  \"status\": \"disponivel\",\n  \"imagem\": \"https://example.com/luna.jpg\",\n  \"contato\": \"adocao@example.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "PUT /animais/{{id}}",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/animais/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Luna\",\n  \"especie\": \"cachorro\",\n  \"idade\": 20,\n  \"porte\": \"medio\",\n  \"sexo\": \"femea\",\n  \"descricao\": \"Animal fictício para testes acadêmicos.\",\n  \"status\": \"adotado\",\n  \"imagem\": \"https://example.com/luna.jpg\",\n  \"contato\": \"adocao@example.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE /animais/{{id}}",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{base_url}}/animais/{{id}}"
+      }
+    }
+  ]
+}

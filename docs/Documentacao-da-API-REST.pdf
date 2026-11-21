@@ -1,0 +1,332 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 7 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1546 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(Documentação da API REST) Tj T*
+(Adotaê — Projeto acadêmico) Tj T*
+() Tj T*
+(Base local: http://localhost:3000) Tj T*
+(URL pública: pendente de publicação autorizada no Render.) Tj T*
+(Após publicar, substituir a base local pela URL real.) Tj T*
+() Tj T*
+(Formato: JSON; POST e PUT usam Content-Type: application/json.) Tj T*
+(Identificador: _id do MongoDB, string hexadecimal de 24 caracteres.) Tj T*
+(Sem filtros, paginação, autenticação ou relacionamentos.) Tj T*
+() Tj T*
+(Animal) Tj T*
+(nome: string; especie: string; idade: número em meses;) Tj T*
+(porte: string; sexo: string; descricao: string; status: string;) Tj T*
+(imagem: string com URL textual; contato: string.) Tj T*
+(Contato fictício dos exemplos: adocao@example.com.) Tj T*
+(_id e __v são metadados gerados pelo Mongoose.) Tj T*
+() Tj T*
+(O schema usa String e Number, como na aula. Campos opcionais;) Tj T*
+(sem enum, required, validação de URL ou regras para idade.) Tj T*
+(PUT preserva campos omitidos. Envie os nove atributos para) Tj T*
+(atualizar o registro completo.) Tj T*
+() Tj T*
+(Exemplos das páginas seguintes obtidos nos testes locais reais.) Tj T*
+(IDs dependem de cada execução. Não é necessário recriar o ID.) Tj T*
+(Auditoria: 16 requisições HTTP com MongoDB local real.) Tj T*
+(Execução isolada em porta 3107; URLs abaixo são exemplos) Tj T*
+(para a porta padrão 3000. Nenhum banco preexistente alterado.) Tj T*
+(Ver também resultados-testes.json e auditoria-academica.md.) Tj T*
+(   Adotaê | Documentação da API REST | 1) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 949 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(GET /animais) Tj T*
+() Tj T*
+(Método HTTP: GET) Tj T*
+(URL: http://localhost:3000/animais) Tj T*
+(Finalidade: Listar todos os animais.) Tj T*
+(Parâmetros: Nenhum. Sem corpo e sem parâmetros de consulta.) Tj T*
+() Tj T*
+(Corpo da requisição:) Tj T*
+(Não se aplica.) Tj T*
+() Tj T*
+(Código de status HTTP: 200) Tj T*
+(Dados retornados / exemplo de resposta:) Tj T*
+([) Tj T*
+(  {) Tj T*
+(    "_id": "6b01dde06b5db476e4e91685",) Tj T*
+(    "nome": "Luna",) Tj T*
+(    "especie": "cachorro",) Tj T*
+(    "idade": 18,) Tj T*
+(    "porte": "medio",) Tj T*
+(    "sexo": "femea",) Tj T*
+(    "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(    "status": "disponivel",) Tj T*
+(    "imagem": "https://example.com/luna.jpg",) Tj T*
+(    "contato": "adocao@example.com",) Tj T*
+(    "__v": 0) Tj T*
+(  }) Tj T*
+(]) Tj T*
+() Tj T*
+(Sem registros: 200 com [].) Tj T*
+(   Adotaê | Documentação da API REST | 2) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1072 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(GET /animais/6b01dde06b5db476e4e91685) Tj T*
+() Tj T*
+(Método HTTP: GET) Tj T*
+(URL: http://localhost:3000/animais/6b01dde06b5db476e4e91685) Tj T*
+(Finalidade: Consultar um animal pelo identificador.) Tj T*
+(Parâmetros: id na rota, obrigatório. Sem corpo.) Tj T*
+() Tj T*
+(Parâmetros de consulta: não se aplicam.) Tj T*
+() Tj T*
+(Corpo da requisição:) Tj T*
+(Não se aplica.) Tj T*
+() Tj T*
+(Código de status HTTP: 200) Tj T*
+(Dados retornados / exemplo de resposta:) Tj T*
+({) Tj T*
+(  "_id": "6b01dde06b5db476e4e91685",) Tj T*
+(  "nome": "Luna",) Tj T*
+(  "especie": "cachorro",) Tj T*
+(  "idade": 18,) Tj T*
+(  "porte": "medio",) Tj T*
+(  "sexo": "femea",) Tj T*
+(  "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(  "status": "disponivel",) Tj T*
+(  "imagem": "https://example.com/luna.jpg",) Tj T*
+(  "contato": "adocao@example.com",) Tj T*
+(  "__v": 0) Tj T*
+(}) Tj T*
+() Tj T*
+(Registro inexistente \(id válido\): 404) Tj T*
+({"mensagem": "Animal não encontrado"}) Tj T*
+(   Adotaê | Documentação da API REST | 3) Tj T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1240 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(POST /animais) Tj T*
+() Tj T*
+(Método HTTP: POST) Tj T*
+(URL: http://localhost:3000/animais) Tj T*
+(Finalidade: Cadastrar um animal.) Tj T*
+(Parâmetros: Sem parâmetros de rota. Corpo JSON de Animal.) Tj T*
+() Tj T*
+(Parâmetros de consulta: não se aplicam.) Tj T*
+() Tj T*
+(Corpo da requisição:) Tj T*
+({) Tj T*
+(  "nome": "Luna",) Tj T*
+(  "especie": "cachorro",) Tj T*
+(  "idade": 18,) Tj T*
+(  "porte": "medio",) Tj T*
+(  "sexo": "femea",) Tj T*
+(  "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(  "status": "disponivel",) Tj T*
+(  "imagem": "https://example.com/luna.jpg",) Tj T*
+(  "contato": "adocao@example.com") Tj T*
+(}) Tj T*
+() Tj T*
+(Código de status HTTP: 201) Tj T*
+(Dados retornados / exemplo de resposta:) Tj T*
+({) Tj T*
+(  "nome": "Luna",) Tj T*
+(  "especie": "cachorro",) Tj T*
+(  "idade": 18,) Tj T*
+(  "porte": "medio",) Tj T*
+(  "sexo": "femea",) Tj T*
+(  "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(  "status": "disponivel",) Tj T*
+(  "imagem": "https://example.com/luna.jpg",) Tj T*
+(  "contato": "adocao@example.com",) Tj T*
+(  "_id": "6b01dde06b5db476e4e91685",) Tj T*
+(  "__v": 0) Tj T*
+(}) Tj T*
+(   Adotaê | Documentação da API REST | 4) Tj T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1412 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(PUT /animais/6b01dde06b5db476e4e91685) Tj T*
+() Tj T*
+(Método HTTP: PUT) Tj T*
+(URL: http://localhost:3000/animais/6b01dde06b5db476e4e91685) Tj T*
+(Finalidade: Atualizar os atributos de um animal existente.) Tj T*
+(Parâmetros: id na rota, obrigatório. Corpo JSON de Animal.) Tj T*
+() Tj T*
+(Parâmetros de consulta: não se aplicam.) Tj T*
+() Tj T*
+(Corpo da requisição:) Tj T*
+({) Tj T*
+(  "nome": "Luna",) Tj T*
+(  "especie": "cachorro",) Tj T*
+(  "idade": 20,) Tj T*
+(  "porte": "medio",) Tj T*
+(  "sexo": "femea",) Tj T*
+(  "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(  "status": "adotado",) Tj T*
+(  "imagem": "https://example.com/luna.jpg",) Tj T*
+(  "contato": "adocao@example.com") Tj T*
+(}) Tj T*
+() Tj T*
+(Código de status HTTP: 200) Tj T*
+(Dados retornados / exemplo de resposta:) Tj T*
+({) Tj T*
+(  "_id": "6b01dde06b5db476e4e91685",) Tj T*
+(  "nome": "Luna",) Tj T*
+(  "especie": "cachorro",) Tj T*
+(  "idade": 20,) Tj T*
+(  "porte": "medio",) Tj T*
+(  "sexo": "femea",) Tj T*
+(  "descricao": "Animal fictício para testes acadêmicos.",) Tj T*
+(  "status": "adotado",) Tj T*
+(  "imagem": "https://example.com/luna.jpg",) Tj T*
+(  "contato": "adocao@example.com",) Tj T*
+(  "__v": 0) Tj T*
+(}) Tj T*
+() Tj T*
+(Registro inexistente \(id válido\): 404) Tj T*
+({"mensagem": "Animal não encontrado"}) Tj T*
+(   Adotaê | Documentação da API REST | 5) Tj T*
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 703 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(DELETE /animais/6b01dde06b5db476e4e91685) Tj T*
+() Tj T*
+(Método HTTP: DELETE) Tj T*
+(URL: http://localhost:3000/animais/6b01dde06b5db476e4e91685) Tj T*
+(Finalidade: Excluir um animal existente.) Tj T*
+(Parâmetros: id na rota, obrigatório. Sem corpo.) Tj T*
+() Tj T*
+(Parâmetros de consulta: não se aplicam.) Tj T*
+() Tj T*
+(Corpo da requisição:) Tj T*
+(Não se aplica.) Tj T*
+() Tj T*
+(Código de status HTTP: 204) Tj T*
+(Dados retornados / exemplo de resposta:) Tj T*
+(Sem corpo. Não há JSON em uma resposta 204.) Tj T*
+() Tj T*
+(Registro inexistente \(id válido\): 404) Tj T*
+({"mensagem": "Animal não encontrado"}) Tj T*
+(   Adotaê | Documentação da API REST | 6) Tj T*
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 1825 >>
+stream
+BT /F1 9 Tf 12 TL 36 806 Td
+(Erros e verificação) Tj T*
+() Tj T*
+(GET, PUT e DELETE com ID válido sem registro:) Tj T*
+(HTTP 404, application/json) Tj T*
+({"mensagem": "Animal não encontrado"}) Tj T*
+() Tj T*
+(GET, PUT e DELETE com ID malformado: HTTP 500, text/html.) Tj T*
+(POST com idade "idade-invalida": HTTP 500, text/html.) Tj T*
+(Não há JSON personalizado nesses erros. O Express fornece) Tj T*
+(HTML padrão com texto nativo em inglês. Em produção, o corpo) Tj T*
+(é genérico e não exibe a pilha de execução.) Tj T*
+() Tj T*
+(Validação do schema segue a aula: String e Number opcionais.) Tj T*
+(Sem required, enum, validação de URL ou limites para idade.) Tj T*
+(Não foram acrescentados tratamentos não ensinados.) Tj T*
+(Recomendação futura, não implementada: estudar tratamento) Tj T*
+(de erros para responder 400 em JSON nessas situações.) Tj T*
+() Tj T*
+(16 testes executados com MongoDB local real, banco exclusivo) Tj T*
+(registrado em resultados-testes.json e porta 3107.) Tj T*
+(CRUD: 200, 201 e 204, corpos verificados.) Tj T*
+(Atualização recuperada posteriormente: persistência confirmada.) Tj T*
+(GET após exclusão e GET/PUT/DELETE de ID ausente: 404.) Tj T*
+(GET/PUT/DELETE malformados e idade incompatível: 500/HTML.) Tj T*
+(Listagem final e consulta direta no MongoDB: 0 documentos.) Tj T*
+(Contagens das coleções preexistentes preservadas.) Tj T*
+() Tj T*
+(Instalação limpa npm ci e npm run verificar: aprovadas.) Tj T*
+(Inicialização com PORT e MONGODB_URI externos: aprovada.) Tj T*
+(Cliente HTTP Python padrão; corpos da coleção Postman usados.) Tj T*
+(Interface Postman não executada. Nenhum framework adicionado.) Tj T*
+(Nenhum push, commit, deploy ou recurso externo criado.) Tj T*
+(URL pública será inserida após publicação autorizada.) Tj T*
+(   Adotaê | Documentação da API REST | 7) Tj T*
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Title (Documentação da API REST) /Author (Adotaê) >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000155 00000 n 
+0000000250 00000 n 
+0000001848 00000 n 
+0000001974 00000 n 
+0000002974 00000 n 
+0000003100 00000 n 
+0000004224 00000 n 
+0000004350 00000 n 
+0000005643 00000 n 
+0000005771 00000 n 
+0000007236 00000 n 
+0000007364 00000 n 
+0000008119 00000 n 
+0000008247 00000 n 
+0000010125 00000 n 
+0000010253 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R /Info 18 0 R >>
+startxref
+10326
+%%EOF
