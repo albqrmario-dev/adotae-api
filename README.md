@@ -45,16 +45,12 @@ A API conecta ao banco antes de receber requisições. Base local: `http://local
 
 POST e PUT recebem JSON com nome, especie, idade (em meses), porte, sexo, descricao, status, imagem e contato. Imagem é apenas uma URL textual. Registros inexistentes com ID válido retornam 404.
 
-## Documentação e validação
+## Documentação
 
 - [Documentação da API REST — PDF](docs/Documentacao-da-API-REST.pdf)
 - [Fonte da documentação](docs/Documentacao-da-API-REST.md)
-- [Auditoria acadêmica e limitações](docs/auditoria-academica.md)
-- [Evidências dos testes](docs/resultados-testes.json)
 - [Coleção Postman](docs/adotae.postman_collection.json)
 
-A validação compreendeu 16 cenários locais, 9 requisições com Atlas e 9 pela API pública. A persistência remota foi confirmada; apenas registros fictícios dos testes foram removidos.
-
-Importe a coleção no Postman. A variável `base_url` usa a URL pública; para execução local, altere-a para o valor de `base_url_local`. Execute POST e copie o `_id` retornado para a variável `id` antes de consultar, atualizar ou excluir. A interface Postman não foi usada nas validações registradas.
+Importe a coleção no Postman. A variável `base_url` usa a URL pública; para execução local, altere-a para o valor de `base_url_local`. Execute POST e copie o `_id` retornado para a variável `id` antes de consultar, atualizar ou excluir.
 
 A API não possui autenticação nem validações de domínio adicionais, conforme o escopo acadêmico. Determinadas entradas inválidas retornam 500 em HTML. O serviço Render Free pode demorar no primeiro acesso após um período de inatividade.
