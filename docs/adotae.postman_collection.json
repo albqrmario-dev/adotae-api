@@ -1,16 +1,21 @@
 {
   "info": {
     "name": "Adotaê — API REST",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "API acadêmica Adotaê. Use base_url para alternar entre o serviço público e o endereço base_url_local. Após POST, copie o _id retornado para id. Use somente dados fictícios e remova apenas seus registros de teste."
   },
   "variable": [
     {
       "key": "base_url",
-      "value": "http://localhost:3000"
+      "value": "https://adotae-api-p1rw.onrender.com"
     },
     {
       "key": "id",
       "value": ""
+    },
+    {
+      "key": "base_url_local",
+      "value": "http://localhost:3000"
     }
   ],
   "item": [
