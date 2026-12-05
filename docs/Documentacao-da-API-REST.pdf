@@ -4,7 +4,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 7 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] >>
+<< /Type /Pages /Count 3 /Kids [7 0 R 9 0 R 11 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -16,347 +16,155 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 3364 >>
+<< /Length 3150 >>
 stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (Documentação da API REST) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Instituto Federal de Pernambuco — IFPE) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (Projeto Adotaê) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Disciplina: Arquitetura de Software) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 698 Tm (Professor: Rafael Ferreira) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Integrantes: Mario Albuquerque e Davi de Melo.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 656 Tm (Finalidade) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 637 Tm (A API REST do Adotaê permite cadastrar, consultar, atualizar e excluir animais para adoção. A) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 623 Tm (entidade Animal não possui relacionamentos com outras entidades.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 595 Tm (Acesso público) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 576 Tm (https://adotae-api-p1rw.onrender.com) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 562 Tm (Repositório: https://github.com/albqrmario-dev/adotae-api) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 534 Tm (Entidade Animal) Tj ET
-0.93 0.95 0.96 rg 46 508 503 21 re f
-BT /F2 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 515 Tm (Atributo) Tj ET
-BT /F2 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 515 Tm (Tipo e significado) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 494 Tm (nome) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 494 Tm (String — nome do animal) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 473 Tm (especie) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 473 Tm (String — espécie) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 452 Tm (idade) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 452 Tm (Number — idade em meses) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 431 Tm (porte) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 431 Tm (String — porte) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 410 Tm (sexo) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 410 Tm (String — sexo) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 389 Tm (descricao) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 389 Tm (String — descrição) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 368 Tm (status) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 368 Tm (String — situação da adoção) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 347 Tm (imagem) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 347 Tm (String — URL textual; sem upload) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 326 Tm (contato) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 326 Tm (String — contato para adoção) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 295 Tm (POST e PUT recebem Content-Type: application/json. _id e __v são metadados do Mongoose. Os) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 281 Tm (exemplos são ilustrativos e usam um único identificador fictício. Em testes, utilize o _id) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 267 Tm (retornado pelo POST; o ID do exemplo não identifica um registro disponível no serviço.) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (1 / 7) Tj ET
+BT /F2 19 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 794 Tm (Documentação da API REST) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 760 Tm (Adotaê — cadastro de animais para adoção.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 746 Tm (Integrantes: Mario Albuquerque e Davi de Melo.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 732 Tm (API: https://adotae-api-p1rw.onrender.com) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 718 Tm (Repositório: https://github.com/albqrmario-dev/adotae-api) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 699 Tm (Dados e formato) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 673 Tm (Animal: nome, especie, porte, sexo, descricao, status, imagem e contato são strings; idade é um) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 659 Tm (número em meses. imagem armazena uma URL, sem upload. Os campos do schema são opcionais.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 645 Tm (POST e PUT usam Content-Type: application/json. As respostas de sucesso são JSON, exceto DELETE) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 631 Tm (\(204, sem corpo\).) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 617 Tm (_id é o identificador gerado pelo MongoDB; __v é um metadado do Mongoose. Nas rotas, substitua :id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 603 Tm (pelo _id retornado no cadastro. Os IDs e dados abaixo são ilustrativos.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 589 Tm (Nenhum endpoint utiliza parâmetros de consulta.) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 570 Tm (GET /animais) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 544 Tm (URL: https://adotae-api-p1rw.onrender.com/animais) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 530 Tm (Finalidade: listar todos os animais.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 516 Tm (Requisição: sem parâmetros de rota e sem corpo.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 502 Tm (Resposta: HTTP 200, array de animais; retorna [] quando não há registros.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 483 Tm (Exemplo de resposta:) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 461 Tm ([) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 450 Tm (  {) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 439 Tm (    "_id": "507f1f77bcf86cd799439011",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 428 Tm (    "nome": "Luna", "especie": "gato", "idade": 18,) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 417 Tm (    "porte": "pequeno", "sexo": "femea",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 406 Tm (    "descricao": "Gata tranquila e sociável.", "status": "disponivel",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 395 Tm (    "imagem": "https://example.com/luna.jpg", "contato": "adocao@example.com",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 384 Tm (    "__v": 0) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 373 Tm (  }) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 362 Tm (]) Tj ET
+0.75 0.78 0.80 RG 0.5 w 44 43 m 551 43 l S
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 44 28 Tm (Adotaê | Documentação da API REST) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (1 / 3) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 2520 >>
+<< /Length 3704 >>
 stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (GET /animais) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Método HTTP: GET) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (URL: https://adotae-api-p1rw.onrender.com/animais) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Finalidade: Listar todos os animais cadastrados.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Parâmetros) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 665 Tm (Rota: nenhum.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 651 Tm (Consulta: nenhum; não há filtros ou paginação.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 623 Tm (Requisição) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 604 Tm (Sem corpo de requisição.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 576 Tm (Resposta) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 557 Tm (HTTP 200 — lista de animais; sem registros, retorna [].) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 543 Tm (Dados retornados: array de documentos Animal.) Tj ET
-0.96 0.97 0.98 rg 46 350 503 179 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 517 Tm ([) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 506 Tm (  {) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 495 Tm (    "_id": "507f1f77bcf86cd799439011",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 484 Tm (    "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 473 Tm (    "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 462 Tm (    "idade": 18,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 451 Tm (    "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 440 Tm (    "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 429 Tm (    "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 418 Tm (    "status": "disponivel",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 407 Tm (    "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 396 Tm (    "contato": "adocao@example.com",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 385 Tm (    "__v": 0) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 374 Tm (  }) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 363 Tm (]) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (2 / 7) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 794 Tm (GET /animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 768 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 754 Tm (Finalidade: consultar um animal.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 740 Tm (Requisição: id obrigatório na rota \(24 caracteres hexadecimais\); sem corpo.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 726 Tm (Resposta: HTTP 200, documento do animal; HTTP 404 se o ID válido não existir.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 712 Tm (Exemplo de requisição: GET /animais/507f1f77bcf86cd799439011) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 693 Tm (Exemplo de resposta \(200\):) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 671 Tm ({) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 660 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 649 Tm (  "nome": "Luna", "especie": "gato", "idade": 18,) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 638 Tm (  "porte": "pequeno", "sexo": "femea",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 627 Tm (  "descricao": "Gata tranquila e sociável.", "status": "disponivel",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 616 Tm (  "imagem": "https://example.com/luna.jpg", "contato": "adocao@example.com",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 605 Tm (  "__v": 0) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 594 Tm (}) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 575 Tm (POST /animais) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 549 Tm (URL: https://adotae-api-p1rw.onrender.com/animais) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 535 Tm (Finalidade: cadastrar um animal.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 521 Tm (Requisição: sem parâmetros de rota; corpo JSON com os dados do animal.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 502 Tm (Exemplo de corpo da requisição:) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 480 Tm ({) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 469 Tm (  "nome": "Luna", "especie": "gato", "idade": 18,) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 458 Tm (  "porte": "pequeno", "sexo": "femea",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 447 Tm (  "descricao": "Gata tranquila e sociável.", "status": "disponivel",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 436 Tm (  "imagem": "https://example.com/luna.jpg", "contato": "adocao@example.com") Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 425 Tm (}) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 406 Tm (Resposta: HTTP 201, documento criado com _id e __v.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 387 Tm (Exemplo de resposta \(201\):) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 365 Tm ({) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 354 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 343 Tm (  "nome": "Luna", "especie": "gato", "idade": 18,) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 332 Tm (  "porte": "pequeno", "sexo": "femea",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 321 Tm (  "descricao": "Gata tranquila e sociável.", "status": "disponivel",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 310 Tm (  "imagem": "https://example.com/luna.jpg", "contato": "adocao@example.com",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 299 Tm (  "__v": 0) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 288 Tm (}) Tj ET
+0.75 0.78 0.80 RG 0.5 w 44 43 m 551 43 l S
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 44 28 Tm (Adotaê | Documentação da API REST) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (2 / 3) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
 endobj
 10 0 obj
-<< /Length 2894 >>
+<< /Length 3589 >>
 stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (GET /animais/:id) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Método HTTP: GET) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Finalidade: Consultar um animal pelo identificador.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Parâmetros) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 665 Tm (Rota: id, obrigatório; identificador hexadecimal de 24 caracteres.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 651 Tm (Exemplo de id: 507f1f77bcf86cd799439011) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 637 Tm (Consulta: nenhum; não há filtros ou paginação.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 609 Tm (Requisição) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 590 Tm (Sem corpo de requisição.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 562 Tm (Resposta) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 543 Tm (HTTP 200 — animal encontrado.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 529 Tm (Dados retornados: documento Animal, incluindo _id e __v.) Tj ET
-0.96 0.97 0.98 rg 46 358 503 157 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 503 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 492 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 481 Tm (  "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 470 Tm (  "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 459 Tm (  "idade": 18,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 448 Tm (  "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 437 Tm (  "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 426 Tm (  "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 415 Tm (  "status": "disponivel",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 404 Tm (  "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 393 Tm (  "contato": "adocao@example.com",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 382 Tm (  "__v": 0) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 371 Tm (}) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 348 Tm (Registro inexistente com id válido: HTTP 404, application/json.) Tj ET
-0.96 0.97 0.98 rg 46 287 503 47 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 322 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 311 Tm (  "mensagem": "Animal não encontrado") Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 300 Tm (}) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (3 / 7) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 794 Tm (PUT /animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 768 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 754 Tm (Finalidade: modificar os dados de um animal existente.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 740 Tm (Requisição: id obrigatório na rota; corpo JSON com os campos a alterar. Os campos omitidos) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 726 Tm (permanecem inalterados; para alterar todos, envie os nove atributos.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 712 Tm (Exemplo de requisição: PUT /animais/507f1f77bcf86cd799439011) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 693 Tm (Exemplo de corpo da requisição:) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 671 Tm ({"idade": 20, "status": "adotado"}) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 652 Tm (Resposta: HTTP 200, documento atualizado; HTTP 404 se o ID válido não existir.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 633 Tm (Exemplo de resposta \(200\):) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 611 Tm ({) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 600 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 589 Tm (  "nome": "Luna", "especie": "gato", "idade": 20,) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 578 Tm (  "porte": "pequeno", "sexo": "femea",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 567 Tm (  "descricao": "Gata tranquila e sociável.", "status": "adotado",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 556 Tm (  "imagem": "https://example.com/luna.jpg", "contato": "adocao@example.com",) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 545 Tm (  "__v": 0) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 534 Tm (}) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 515 Tm (DELETE /animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 489 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 475 Tm (Finalidade: excluir um animal existente.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 461 Tm (Requisição: id obrigatório na rota; sem corpo.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 447 Tm (Exemplo: DELETE /animais/507f1f77bcf86cd799439011) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 433 Tm (Resposta: HTTP 204, sem corpo; HTTP 404 se o ID válido não existir.) Tj ET
+BT /F2 13 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 414 Tm (Erros e observação) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 388 Tm (GET por ID, PUT e DELETE retornam HTTP 404 com este JSON quando o ID é válido e o registro não) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 374 Tm (existe:) Tj ET
+BT /F3 8.5 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 352 Tm ({"mensagem": "Animal não encontrado"}) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 333 Tm (IDs malformados e idade não conversível em número retornam HTTP 500 em HTML. O primeiro acesso ao) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 319 Tm (Render pode demorar após inatividade.) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 305 Tm (No PUT, foi utilizada a opção { new: true } para retornar o documento atualizado. Essa opção não) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.22 rg 1 0 0 1 44 291 Tm (aparece no exemplo da página 26 da Aula 05, mas atende ao retorno descrito na página 32.) Tj ET
+0.75 0.78 0.80 RG 0.5 w 44 43 m 551 43 l S
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 44 28 Tm (Adotaê | Documentação da API REST) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (3 / 3) Tj ET
 endstream
 endobj
 11 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
 endobj
 12 0 obj
-<< /Length 3294 >>
-stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (POST /animais) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Método HTTP: POST) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (URL: https://adotae-api-p1rw.onrender.com/animais) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Finalidade: Cadastrar um animal.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Parâmetros) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 665 Tm (Rota: nenhum.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 651 Tm (Consulta: nenhum; não há filtros ou paginação.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 623 Tm (Requisição) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 604 Tm (Corpo JSON com os atributos do animal:) Tj ET
-0.96 0.97 0.98 rg 46 455 503 135 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 578 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 567 Tm (  "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 556 Tm (  "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 545 Tm (  "idade": 18,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 534 Tm (  "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 523 Tm (  "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 512 Tm (  "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 501 Tm (  "status": "disponivel",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 490 Tm (  "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 479 Tm (  "contato": "adocao@example.com") Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 468 Tm (}) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 440 Tm (Resposta) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 421 Tm (HTTP 201 — animal criado.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 407 Tm (Dados retornados: documento Animal, incluindo _id e __v.) Tj ET
-0.96 0.97 0.98 rg 46 236 503 157 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 381 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 370 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 359 Tm (  "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 348 Tm (  "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 337 Tm (  "idade": 18,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 326 Tm (  "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 315 Tm (  "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 304 Tm (  "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 293 Tm (  "status": "disponivel",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 282 Tm (  "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 271 Tm (  "contato": "adocao@example.com",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 260 Tm (  "__v": 0) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 249 Tm (}) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (4 / 7) Tj ET
-endstream
-endobj
-13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
-endobj
-14 0 obj
-<< /Length 4062 >>
-stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (PUT /animais/:id) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Método HTTP: PUT) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Finalidade: Atualizar os atributos de um animal existente.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Parâmetros) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 665 Tm (Rota: id, obrigatório; identificador hexadecimal de 24 caracteres.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 651 Tm (Exemplo de id: 507f1f77bcf86cd799439011) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 637 Tm (Consulta: nenhum; não há filtros ou paginação.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 609 Tm (Requisição) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 590 Tm (Corpo JSON com os atributos do animal:) Tj ET
-0.96 0.97 0.98 rg 46 441 503 135 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 564 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 553 Tm (  "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 542 Tm (  "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 531 Tm (  "idade": 20,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 520 Tm (  "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 509 Tm (  "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 498 Tm (  "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 487 Tm (  "status": "adotado",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 476 Tm (  "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 465 Tm (  "contato": "adocao@example.com") Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 454 Tm (}) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 426 Tm (Resposta) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 407 Tm (HTTP 200 — animal atualizado.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 393 Tm (Dados retornados: documento Animal, incluindo _id e __v.) Tj ET
-0.96 0.97 0.98 rg 46 222 503 157 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 367 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 356 Tm (  "_id": "507f1f77bcf86cd799439011",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 345 Tm (  "nome": "Luna",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 334 Tm (  "especie": "cachorro",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 323 Tm (  "idade": 20,) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 312 Tm (  "porte": "medio",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 301 Tm (  "sexo": "femea",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 290 Tm (  "descricao": "Animal fictício para exemplo acadêmico.",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 279 Tm (  "status": "adotado",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 268 Tm (  "imagem": "https://example.com/luna.jpg",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 257 Tm (  "contato": "adocao@example.com",) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 246 Tm (  "__v": 0) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 235 Tm (}) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 212 Tm (Registro inexistente com id válido: HTTP 404, application/json.) Tj ET
-0.96 0.97 0.98 rg 46 151 503 47 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 186 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 175 Tm (  "mensagem": "Animal não encontrado") Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 164 Tm (}) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 141 Tm (Campos omitidos permanecem inalterados. Envie os nove atributos para atualizar o cadastro) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 127 Tm (completo.) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (5 / 7) Tj ET
-endstream
-endobj
-15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
-endobj
-16 0 obj
-<< /Length 1696 >>
-stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (DELETE /animais/:id) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 740 Tm (Método HTTP: DELETE) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 726 Tm (URL: https://adotae-api-p1rw.onrender.com/animais/:id) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 712 Tm (Finalidade: Excluir um animal existente.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 684 Tm (Parâmetros) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 665 Tm (Rota: id, obrigatório; identificador hexadecimal de 24 caracteres.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 651 Tm (Exemplo de id: 507f1f77bcf86cd799439011) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 637 Tm (Consulta: nenhum; não há filtros ou paginação.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 609 Tm (Requisição) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 590 Tm (Sem corpo de requisição.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 562 Tm (Resposta) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 543 Tm (HTTP 204 — exclusão confirmada. Corpo vazio, sem JSON.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 520 Tm (Registro inexistente com id válido: HTTP 404, application/json.) Tj ET
-0.96 0.97 0.98 rg 46 459 503 47 re f
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 494 Tm ({) Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 483 Tm (  "mensagem": "Animal não encontrado") Tj ET
-BT /F3 9.2 Tf 0.12 0.16 0.20 rg 1 0 0 1 54 472 Tm (}) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (6 / 7) Tj ET
-endstream
-endobj
-17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
-endobj
-18 0 obj
-<< /Length 3769 >>
-stream
-BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 793 Tm (Validação e limitações) Tj ET
-0.18 0.28 0.34 RG 0.8 w 46 762 m 549 762 l S
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 735 Tm (Evidências de funcionamento) Tj ET
-0.93 0.95 0.96 rg 46 709 503 21 re f
-BT /F2 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 716 Tm (Etapa) Tj ET
-BT /F2 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 716 Tm (Verificações realizadas) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 695 Tm (Auditoria local) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 695 Tm (16 cenários; MongoDB real e banco isolado) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 674 Tm (MongoDB Atlas) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 674 Tm (9 requisições; persistência remota confirmada) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 53 653 Tm (Render público) Tj ET
-BT /F1 9 Tf 0.12 0.16 0.20 rg 1 0 0 1 180 653 Tm (9 requisições pela URL pública; CRUD confirmado) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 622 Tm (Nos testes com Atlas e Render, cadastro e atualização foram conferidos diretamente na coleção) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 608 Tm (animals. Apenas os registros fictícios criados nos testes foram removidos. Os dados) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 594 Tm (preexistentes foram preservados e conferidos por hashes. Detalhes em resultados-testes.json.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 566 Tm (Limitações do escopo acadêmico) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 547 Tm (Não há autenticação, relacionamentos, upload, filtros ou paginação. O schema utiliza String e) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 533 Tm (Number, com atributos opcionais, sem validações adicionais de domínio. Não há regras de) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 519 Tm (obrigatoriedade, valores permitidos ou limites para idade.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 496 Tm (ID malformado em GET, PUT ou DELETE e idade não conversível em POST retornam HTTP 500 em HTML,) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 482 Tm (sem JSON personalizado. Esse comportamento foi verificado na auditoria local. Mensagens) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 468 Tm (próprias da API estão em português; erros nativos podem conter texto em inglês.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 445 Tm (A opção { new: true } no PUT não aparece na página 26 da Aula 05; retorna o documento) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 431 Tm (atualizado, conforme descrito na página 32. Não há comprovação de aprovação específica do) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 417 Tm (professor. O aviso de depreciação observado na homologação está registrado na auditoria.) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 394 Tm (O Render Free pode suspender a instância após um período sem requisições. O primeiro acesso) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 380 Tm (posterior pode demorar enquanto o serviço é iniciado.) Tj ET
-BT /F2 11 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 352 Tm (Implementação validada) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 333 Tm (Branch: main) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 319 Tm (Commit da implementação publicada:) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 305 Tm (6d1a3624c74d5803714829b3579725b7f086e27f) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 291 Tm (As evidências históricas são mantidas nos documentos do projeto. A coleção Postman permite) Tj ET
-BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 46 277 Tm (alternar entre a URL pública e a execução local.) Tj ET
-0.75 0.78 0.80 RG 0.5 w 46 43 m 549 43 l S
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 46 28 Tm (Adotaê | Arquitetura de Software | IFPE) Tj ET
-BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 525 28 Tm (7 / 7) Tj ET
-endstream
-endobj
-19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
-endobj
-20 0 obj
-<< /Title (Documentação da API REST) /Author (Projeto Adotaê - IFPE) >>
+<< /Title (Documentação da API REST) /Author (Mario Albuquerque e Davi de Melo) >>
 endobj
 xref
-0 21
+0 13
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
-0000000162 00000 n 
-0000000259 00000 n 
-0000000361 00000 n 
-0000000456 00000 n 
-0000003872 00000 n 
-0000004018 00000 n 
-0000006590 00000 n 
-0000006736 00000 n 
-0000009683 00000 n 
-0000009831 00000 n 
-0000013178 00000 n 
-0000013326 00000 n 
-0000017441 00000 n 
-0000017589 00000 n 
-0000019338 00000 n 
-0000019486 00000 n 
-0000023308 00000 n 
-0000023456 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000428 00000 n 
+0000003630 00000 n 
+0000003776 00000 n 
+0000007532 00000 n 
+0000007678 00000 n 
+0000011320 00000 n 
+0000011468 00000 n 
 trailer
-<< /Size 21 /Root 1 0 R /Info 20 0 R >>
+<< /Size 13 /Root 1 0 R /Info 12 0 R >>
 startxref
-23544
+11567
 %%EOF
